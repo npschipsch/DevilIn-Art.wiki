@@ -18,7 +18,7 @@ The webpage shall be in the following path: **/index.html**
 
 ### Art
 #### Rate Content
-> (visible for logged in users only)
+> (visible for registered users only)
 
 The purpose of this webpage is to rate newly uploaded content as either safe for work or not.
 This is done by logged in users. Several users rate the same uploaded data anonymously and the majority of votes decides the rating.
@@ -86,6 +86,26 @@ The request may contain:
 The webpage shall be in the following path: **/os/requests.html**
 ***
 
+### Profile
+> (visible for registered users only)
+
+This webpage provides all details of a user.
+
+The profile must contain:
+* a username
+* age of user (internally saved as birthdate)
+* a standard avatar (individual picture may be uploaded)
+* an email address
+* date of registration
+
+The profile may contain:
+* place of residence (country, county)
+* interests (artwise)
+* accepted commissions
+* own uploaded content (pictures, drawings, music, tutorials, posts in forum)
+
+The webpage shall be in the following path: **/profile.html**
+***
 ### Forum
 The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community. They can discuss about their improvement, about different techniques etc.
 
