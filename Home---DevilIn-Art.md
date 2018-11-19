@@ -91,7 +91,7 @@ The webpage shall be in the following path: **/os/requests.html**
 This webpage should provide access to the features for registered users.
 It asks for the user's username respectively email address and password.
 
-The webpage shall be in the following path: **/login.html**
+The webpage shall be in the following path: **/user/login.html**
 ***
 ### Register
 This webpage should ask a new user to insert the following mandatory things:
@@ -101,7 +101,7 @@ This webpage should ask a new user to insert the following mandatory things:
 A new user may enter:
 * place of residence (country, county)  
 
-The webpage shall be in the following path: **/register.html**
+The webpage shall be in the following path: **/user/register.html**
 ***
 ### Profile
 > (visible for registered users only)
@@ -121,7 +121,7 @@ The profile may contain:
 * accepted commissions
 * own uploaded content (pictures, drawings, music, tutorials, posts in forum)
 
-The webpage shall be in the following path: **/profile.html**
+The webpage shall be in the following path: **/user/profile.html**
 ***
 ### Forum
 The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community. They can discuss about their improvement, about different techniques etc.
