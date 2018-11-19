@@ -80,4 +80,6 @@ A space for the web developers to immortalize themselves.
 ***
 
 ## Design Diagram
+The [Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Design%20Diagram.png) for our Website:
+
 ![Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Design%20Diagram.png)
