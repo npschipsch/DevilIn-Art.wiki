@@ -87,7 +87,7 @@ The webpage shall be in the following path: **/os/requests.html**
 ***
 
 ### Forum
-The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community.They can discuss about their improvement, about different techniques etc.
+The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community. They can discuss about their improvement, about different techniques etc.
 
 The webpage shall be in the following path: **/forum.html**
 ***
