@@ -78,3 +78,6 @@ A page, meant to get in contact with us. Email address as well as location and
 A space for the web developers to immortalize themselves.
 ***
 ***
+
+## Design Diagram
+
