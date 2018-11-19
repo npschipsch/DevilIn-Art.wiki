@@ -13,7 +13,7 @@ Furthermore we want to give less experienced users the opportunity to improve th
 ### DevilIn Art
 The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also "Rate Content" for further information).
 
-The webpage's name should be: **index.html**
+The webpage shall be in the following path: **/index.html**
 ***
 
 ### Art
@@ -22,22 +22,35 @@ The webpage's name should be: **index.html**
 
 The purpose of this webpage is to rate newly uploaded content as either safe for work or not.
 This is done by logged in users. Several users rate the same uploaded data anonymously and the majority of votes decides the rating.
+
+
+The webpage shall be in the following path: **/art/rating.html**
 #### Pictures and Animations
 This webpage should provide a gallery with clickable images respectively animations, that are also accessible like a slideshow once opened.
 There should be a safe-for-work-mode, so that users can be sure to not get any explicit content.
+
+The webpage shall be in the following path: **/art/pictures_animations.html**
 #### Handcrafting
 Here is the place for logged in users to upload pictures of their scultpures or any other kind of threedimensional artwork.
+
+The webpage shall be in the following path: **/art/handcraft.html**
 #### Music
 In this section, logged in users can upload self arranged music pieces.
+
+The webpage shall be in the following path: **/art/music.html**
 ***
 
 ### Tutorials
 #### Video Guides
 Registered users can upload instructional videos, where they show how to draw, sculpt or compose.
 The guides shall be displayed as a list and may be sorted by publishing date, author or category (drawing, sculpting, music). The list begins with the newest guide by default.
+
+The webpage shall be in the following path: **/tuts/video_guides.html**
 #### Text Guides
 Registered users can write textual descriptions and how-tos with optional images.
 The guides shall be displayed as a list and may be sorted by publishing date, author or category (drawing, sculpting, music).
+
+The webpage shall be in the following path: **/tuts/text_guides.html**
 ***
 
 ### Offer & Search
@@ -55,6 +68,8 @@ The offers may contain:
 * a deadline for the final date of a commission
 * sample pictures from the artist
 * a range for the pricing
+
+The webpage shall be in the following path: **/os/commissions.html**
 #### Requests
 Here is a place for logged in users to create a request for a specific kind of artwork.
 
@@ -67,22 +82,32 @@ The request may contain:
 * materials to be used
 * a price expectation
 * sample pictures of a certain style or reference artwork
+
+The webpage shall be in the following path: **/os/requests.html**
 ***
 
 ### Forum
 The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community.
+
+The webpage shall be in the following path: **/forum.html**
 ***
 
 ### Store
 As artists ourselves, we also want to offer some merchandising from our website in our own store. There shall be mugs, T-shirts and wallpapers (some of them a selection of artworks from our registered users).
+
+The webpage shall be in the following path: **/store.html**
 ***
 
 ### Contact
 A page, meant to get in contact with us. Email address as well as location and
+
+The webpage shall be in the following path: **/contact.html**
 ***
 
 ### Imprint
 A space for the web developers to immortalize themselves.
+
+The webpage shall be in the following path: **/imprint.html**
 ***
 ***
 
