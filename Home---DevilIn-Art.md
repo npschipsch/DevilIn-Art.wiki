@@ -10,6 +10,8 @@ Furthermore we want to give less experienced users the opportunity to improve th
 ## Webpages including their purpose and content
 ### DevilIn Art
 The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also "Rate Content" for further information).
+
+The webpage's name should be: **index.html**
 ***
 
 ### Art
