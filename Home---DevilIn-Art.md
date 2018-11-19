@@ -152,6 +152,6 @@ The webpage shall be in the following path: **/imprint.html**
 We want our store page to be based on an XML file. The page should be structured as a list and let the user order the items by price or category (T-shirs, mugs, wallpapers).
 
 ## Design Diagram
-The [Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Design%20Diagram.png) for our Website:
+The [Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Design%20Diagram.png) for our Website:
 
-![Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Design%20Diagram.png)
+![Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Design%20Diagram.png)
