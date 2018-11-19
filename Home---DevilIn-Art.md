@@ -99,7 +99,7 @@ The webpage shall be in the following path: **/store.html**
 ***
 
 ### Contact
-A page, meant to get in contact with us. Email address as well as location and
+A page, meant to get in contact with us. Email address as well as location shall be displayed.
 
 The webpage shall be in the following path: **/contact.html**
 ***
