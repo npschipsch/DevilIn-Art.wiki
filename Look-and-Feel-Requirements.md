@@ -10,7 +10,7 @@ Use [our palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/P
 ![Color Palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
 
 ### SVG Requirement:
-	- convert the picture of our logo without background into an svg image and use it as branding on the website
+Convert the picture of our logo without background into an svg image and use it as branding on the Website and standard avatar for registered users.
 
 ### Logos:
 [Logo with background:](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO.png)
