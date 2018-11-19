@@ -6,7 +6,7 @@ Therefore we want to have a website that combines shareability and a proper way 
 For this website, we want to create a place of exchange. Where users can offer commissions for artworks or request a specific one.
 
 ## Webpages including their purpose and content
-### Home
+### DevilIn Art
 The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also "Rate Content" for further information).
 ***
 
@@ -79,6 +79,9 @@ A page, meant to get in contact with us. Email address as well as location and
 A space for the web developers to immortalize themselves.
 ***
 ***
+
+## XML Requirement
+We want our store page to be based on an XML file. The page should be structured as a list and let the user order the items by price or category (T-shirs, mugs, wallpapers).
 
 ## Design Diagram
 The [Design Diagram](https://github.com/npschipsch/DevilIn-Art/blob/master/Design%20Diagram.png) for our Website:
