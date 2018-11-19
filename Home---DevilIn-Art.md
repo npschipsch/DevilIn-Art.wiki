@@ -37,6 +37,8 @@ The webpage shall be in the following path: **/art/handcraft.html**
 #### Music
 In this section, logged in users can upload self arranged music pieces. May these be song lyrics, a self-composed piece of music or any other kind of art with music.
 
+An exemplary content may be: [Chopstick Waltz - Wristcutter's Edition](https://github.com/npschipsch/DevilIn-Art/blob/master/audio/Chopstick%20Waltz%20-%20Wristcutters%20Edition.ogg)
+
 The webpage shall be in the following path: **/art/music.html**
 ***
 
@@ -85,7 +87,22 @@ The request may contain:
 
 The webpage shall be in the following path: **/os/requests.html**
 ***
+### Login
+This webpage should provide access to the features for registered users.
+It asks for the user's username respectively email address and password.
 
+The webpage shall be in the following path: **/login.html**
+***
+### Register
+This webpage should ask a new user to insert the following mandatory things:
+* date of birth
+* username
+
+A new user may enter:
+* place of residence (country, county)  
+
+The webpage shall be in the following path: **/register.html**
+***
 ### Profile
 > (visible for registered users only)
 
