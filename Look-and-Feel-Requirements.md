@@ -22,3 +22,5 @@ Convert the picture of our logo without background into an svg image and use it 
 ![Logo without Background](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO_wo_bg.png)
 
 ## Layout
+
+Use the following [layout](https://github.com/npschipsch/DevilIn-Art/blob/master/layout.png):
