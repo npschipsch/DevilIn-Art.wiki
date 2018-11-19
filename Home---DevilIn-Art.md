@@ -7,8 +7,6 @@ For this website, we want to create a place of exchange. Where users can offer c
 
 Furthermore we want to give less experienced users the opportunity to improve their skills and to avoid beginner's mistakes for example by watching video or text guides provided by other users who want to share their techniques.
 
-In addition we provide a forum where the users can discuss for example about their improvement or the different techniques etc.
-
 ## Webpages including their purpose and content
 ### DevilIn Art
 The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also "Rate Content" for further information).
