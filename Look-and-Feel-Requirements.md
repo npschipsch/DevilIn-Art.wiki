@@ -1,17 +1,16 @@
 # Look and Feel Requirements
 ### Fonts (Google Fonts):
 Use the following fonts:
-- DevilIn Art font: [Pacifico](https://github.com/npschipsch/DevilIn-Art/blob/master/assets/Pacifico-Regular.ttf)
-- header font: [Cardo](https://github.com/npschipsch/DevilIn-Art/blob/master/assets/Cardo-Regular.ttf)
-- text font: [Josefin Sans](https://github.com/npschipsch/DevilIn-Art/blob/master/assets/JosefinSans-Regular.ttf)
+- headings and sub headings font: [Cardo](https://github.com/npschipsch/DevilIn-Art/blob/master/assets/Cardo-Regular.ttf)
+- regular text font: [Josefin Sans](https://github.com/npschipsch/DevilIn-Art/blob/master/assets/JosefinSans-Regular.ttf)
 
 ### Colours:
-use [our palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
+Use [our palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
 
 ![Color Palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
 
 ### SVG Requirement:
-	- convert the picture of our logo without background into an svg image
+	- convert the picture of our logo without background into an svg image and use it as branding on the website
 
 ### Logos:
 [Logo with background:](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO.png)
