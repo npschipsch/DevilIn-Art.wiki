@@ -7,27 +7,28 @@ For this website, we want to create a place of exchange. Where users can offer c
 
 ## Webpages including their purpose and content
 ### Home
-
+The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also Rate Content for further information).
 ***
 
 ### Art
 #### Rate Content
-> (logged in users only)
+> (visible for logged in users only)
 
-The Purpose of this webpage is to rate newly uploaded content as either safe for work or not.
+The purpose of this webpage is to rate newly uploaded content as either safe for work or not.
 This is done by logged in users. Several users rate the same uploaded data anonymously and the majority of votes decides the rating.
 #### Pictures and Animations
 This webpage should provide a gallery with clickable images respectively animations, that are also accessible like a slideshow once opened.
 There should be a safe-for-work-mode, so that users can be sure to not get any explicit content.
 #### Handcrafting
+Here is the place for logged in users to upload pictures of their scultpures or any other kind of threedimensional artwork.
 #### Music
-
+In this section, logged in users can upload self arranged music pieces.
 ***
 
 ### Tutorials
 #### Video Guides
 Registered users can upload instructional videos, where they show how to draw, sculpt or compose.
-The guides shall be displayed as a list and may be sorted by publishing date, author or category (drawing, sculpting, music).
+The guides shall be displayed as a list and may be sorted by publishing date, author or category (drawing, sculpting, music). The list begins with the newest guide by default.
 #### Text Guides
 Registered users can write textual descriptions and how-tos with optional images.
 The guides shall be displayed as a list and may be sorted by publishing date, author or category (drawing, sculpting, music).
@@ -36,31 +37,44 @@ The guides shall be displayed as a list and may be sorted by publishing date, au
 ### Offer & Search
 #### Commissions
 Here is a place for logged in users to offer commissions on a specific kind of artwork.
+The webpage should be public though.
+
 The offers must contain:
-* the name of the user
+* the username
 * the category of art (drawing/animation, sculpture, music)
 * left amount of free slots (how many commissions are available/manageable by the artist)
+
 The offers may contain:
 * a deadline for the final date of a commission
 * sample pictures from the artist
-* 
+* a range for the pricing
 #### Requests
+Here is a place for logged in users to create a request for a specific kind of artwork.
+The webpage should be public though.
 
+The requests must contain:
+* the username
+* the category of art (drawing/animation, sculpture, music)
+* a first description of the artwork
+
+The request may contain:
+* a desired price
+* sample pictures of a certain style or reference artwork
 ***
 
 ### Forum
-
+The place for registered users to exchange opinions and experiences they made but also to seek help among others in the community.
 ***
 
 ### Store
-
+As artists ourselves, we also want to offer some merchandising from our website in our own store. There shall be mugs, T-shirts and wallpapers (some of them a selection of artworks from our registered users).
 ***
 
 ### Contact
-
+A page, meant to get in contact with us. Email address as well as location and
 ***
 
 ### Imprint
-
+A space for the web developers to immortalize themselves.
 ***
 ***
