@@ -24,9 +24,6 @@
 	- my tutorials / pitures -> my content
 	
 
-### svg requirement:
-	- convert the picture of our logo to a svg image
-
 ### xml requirement:
 	- list of commissions / searches
 
@@ -36,4 +33,19 @@
 	- text font : Josefin Sans
 
 ### colors:
-	- 
+use [our palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
+
+![Color Palette](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/Palette.png)
+
+### svg requirement:
+	- convert the picture of our logo into an svg image
+
+### Logos:
+[Logo with background:](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO.png)
+
+![Logo with Background](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO.png)
+
+[Logo without background:](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO_wo_bg.png)
+
+![Logo without Background](https://github.com/npschipsch/DevilIn-Art/blob/master/Images/DIA%20LOGO_wo_bg.png)
+
