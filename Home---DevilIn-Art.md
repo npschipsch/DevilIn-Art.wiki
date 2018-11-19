@@ -7,7 +7,7 @@ For this website, we want to create a place of exchange. Where users can offer c
 
 ## Webpages including their purpose and content
 ### Home
-The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also Rate Content for further information).
+The webite's homepage should always display a selection of the newest uploads from the sections Pictures/Animations, Handcrafting and Music. The displayed content here must be safe for work (see also "Rate Content" for further information).
 ***
 
 ### Art
@@ -37,7 +37,6 @@ The guides shall be displayed as a list and may be sorted by publishing date, au
 ### Offer & Search
 #### Commissions
 Here is a place for logged in users to offer commissions on a specific kind of artwork.
-The webpage should be public though.
 
 The offers must contain:
 * the username
@@ -45,12 +44,13 @@ The offers must contain:
 * left amount of free slots (how many commissions are available/manageable by the artist)
 
 The offers may contain:
+* used materials
+* pieces, the artist won't do
 * a deadline for the final date of a commission
 * sample pictures from the artist
 * a range for the pricing
 #### Requests
 Here is a place for logged in users to create a request for a specific kind of artwork.
-The webpage should be public though.
 
 The requests must contain:
 * the username
@@ -58,7 +58,8 @@ The requests must contain:
 * a first description of the artwork
 
 The request may contain:
-* a desired price
+* materials to be used
+* a price expectation
 * sample pictures of a certain style or reference artwork
 ***
 
